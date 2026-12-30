@@ -1,0 +1,232 @@
+[
+ {
+  "id": "C01",
+  "link": "gravacao-c01",
+  "realizadaEm": "2026-01-10T10:00:00Z",
+  "registradaEm": "2026-01-10T13:00:00Z",
+  "qualificadaNoCrm": true,
+  "anotacao": "Empresa de software com 120 funcionários. Pediu proposta até sexta.",
+  "humano": "conforme",
+  "respostaIa": {
+   "segmento": {
+    "valor": "software",
+    "trecho": "Empresa de software"
+   },
+   "funcionarios": {
+    "valor": 120,
+    "trecho": "120 funcionários"
+   },
+   "temInteresse": {
+    "valor": true,
+    "trecho": "Pediu proposta até sexta"
+   }
+  }
+ },
+ {
+  "id": "C02",
+  "link": "gravacao-c02",
+  "realizadaEm": "2026-01-10T10:00:00Z",
+  "registradaEm": "2026-01-10T13:00:00Z",
+  "qualificadaNoCrm": true,
+  "anotacao": "Loja de varejo, time de 8 pessoas. Achou interessante e pediu para ligar depois.",
+  "humano": "divergente",
+  "respostaIa": {
+   "segmento": {
+    "valor": "varejo",
+    "trecho": "Loja de varejo"
+   },
+   "funcionarios": {
+    "valor": 8,
+    "trecho": "time de 8 pessoas"
+   },
+   "temInteresse": {
+    "valor": true,
+    "trecho": "pediu para ligar depois"
+   }
+  }
+ },
+ {
+  "id": "C03",
+  "link": "gravacao-c03",
+  "realizadaEm": "2026-01-10T10:00:00Z",
+  "registradaEm": "2026-01-10T13:00:00Z",
+  "qualificadaNoCrm": false,
+  "anotacao": "Prestadora de serviços com 200 funcionários. Quer ver a demonstração com o diretor na terça.",
+  "humano": "divergente",
+  "respostaIa": {
+   "segmento": {
+    "valor": "servicos",
+    "trecho": "Prestadora de serviços"
+   },
+   "funcionarios": {
+    "valor": 200,
+    "trecho": "200 funcionários"
+   },
+   "temInteresse": {
+    "valor": true,
+    "trecho": "Quer ver a demonstração com o diretor na terça"
+   }
+  }
+ },
+ {
+  "id": "C04",
+  "link": "gravacao-c04",
+  "realizadaEm": "2026-01-10T10:00:00Z",
+  "registradaEm": "2026-01-10T13:00:00Z",
+  "qualificadaNoCrm": true,
+  "anotacao": "Software para clínicas. Falou que a empresa cresceu bastante. Pediu contrato para avaliar.",
+  "humano": "revisar leitura",
+  "respostaIa": {
+   "segmento": {
+    "valor": "software",
+    "trecho": "Software para clínicas"
+   },
+   "funcionarios": {
+    "valor": 80,
+    "trecho": "a empresa cresceu bastante"
+   },
+   "temInteresse": {
+    "valor": true,
+    "trecho": "Pediu contrato para avaliar"
+   }
+  }
+ },
+ {
+  "id": "C05",
+  "link": "gravacao-c05",
+  "realizadaEm": "2026-01-10T10:00:00Z",
+  "registradaEm": "2026-01-10T13:00:00Z",
+  "qualificadaNoCrm": true,
+  "anotacao": "Rede de varejo, 340 funcionários. Elogiou o material e disse que por agora não vai seguir.",
+  "humano": "divergente",
+  "respostaIa": {
+   "segmento": {
+    "valor": "varejo",
+    "trecho": "Rede de varejo"
+   },
+   "funcionarios": {
+    "valor": 340,
+    "trecho": "340 funcionários"
+   },
+   "temInteresse": {
+    "valor": false,
+    "trecho": "por agora não vai seguir"
+   }
+  }
+ },
+ {
+  "id": "C06",
+  "link": "gravacao-c06",
+  "realizadaEm": "2026-01-10T10:00:00Z",
+  "registradaEm": "2026-01-12T10:00:00Z",
+  "qualificadaNoCrm": true,
+  "anotacao": "Serviços contábeis, 65 funcionários. Marcou nova reunião com a sócia.",
+  "humano": "divergente",
+  "respostaIa": {
+   "segmento": {
+    "valor": "servicos",
+    "trecho": "Serviços contábeis"
+   },
+   "funcionarios": {
+    "valor": 65,
+    "trecho": "65 funcionários"
+   },
+   "temInteresse": {
+    "valor": true,
+    "trecho": "Marcou nova reunião com a sócia"
+   }
+  }
+ },
+ {
+  "id": "C07",
+  "link": "gravacao-c07",
+  "realizadaEm": "2026-01-10T10:00:00Z",
+  "registradaEm": "2026-01-10T13:00:00Z",
+  "qualificadaNoCrm": true,
+  "anotacao": "Software de logística, 90 funcionários. Gostou muito da apresentação.",
+  "humano": "divergente",
+  "respostaIa": {
+   "segmento": {
+    "valor": "software",
+    "trecho": "Software de logística"
+   },
+   "funcionarios": {
+    "valor": 90,
+    "trecho": "90 funcionários"
+   },
+   "temInteresse": {
+    "valor": true,
+    "trecho": "Gostou muito da apresentação"
+   }
+  }
+ },
+ {
+  "id": "C08",
+  "link": "gravacao-c08",
+  "realizadaEm": "2026-01-10T10:00:00Z",
+  "registradaEm": "2026-01-10T13:00:00Z",
+  "qualificadaNoCrm": false,
+  "anotacao": "Varejo de moda, 150 funcionários. Sem interesse, já renovou com outro fornecedor.",
+  "humano": "conforme",
+  "respostaIa": {
+   "segmento": {
+    "valor": "varejo",
+    "trecho": "Varejo de moda"
+   },
+   "funcionarios": {
+    "valor": 150,
+    "trecho": "150 funcionários"
+   },
+   "temInteresse": {
+    "valor": false,
+    "trecho": "Sem interesse, já renovou com outro fornecedor"
+   }
+  }
+ },
+ {
+  "id": "C09",
+  "link": "gravacao-c09",
+  "realizadaEm": "2026-01-10T10:00:00Z",
+  "registradaEm": "2026-01-10T13:00:00Z",
+  "qualificadaNoCrm": true,
+  "anotacao": "Indústria de peças, 500 funcionários. Pediu orçamento.",
+  "humano": "divergente",
+  "respostaIa": {
+   "segmento": {
+    "valor": "industria",
+    "trecho": "Indústria de peças"
+   },
+   "funcionarios": {
+    "valor": 500,
+    "trecho": "500 funcionários"
+   },
+   "temInteresse": {
+    "valor": true,
+    "trecho": "Pediu orçamento"
+   }
+  }
+ },
+ {
+  "id": "C10",
+  "link": "gravacao-c10",
+  "realizadaEm": "2026-01-10T10:00:00Z",
+  "registradaEm": "2026-01-10T13:00:00Z",
+  "qualificadaNoCrm": true,
+  "anotacao": "Consultoria de serviços, 75 funcionários. Pediu para incluir o financeiro na próxima conversa.",
+  "humano": "conforme",
+  "respostaIa": {
+   "segmento": {
+    "valor": "servicos",
+    "trecho": "Consultoria de serviços"
+   },
+   "funcionarios": {
+    "valor": 75,
+    "trecho": "75 funcionários"
+   },
+   "temInteresse": {
+    "valor": true,
+    "trecho": "Pediu para incluir o financeiro na próxima conversa"
+   }
+  }
+ }
+]

@@ -1,0 +1,8 @@
+{
+  "name": "auditoria-qualificacao-comercial",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Auditoria de qualificação com leitura por IA, prova por campo e conferência humana",
+  "engines": { "node": ">=20" },
+  "scripts": { "relatorio": "node relatorio.js", "test": "node --test auditoria.test.js" }
+}

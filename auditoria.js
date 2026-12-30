@@ -1,4 +1,5 @@
 'use strict';
+const { conferir } = require('./leitura-ia');
 
 // Confronta o que foi registrado no CRM com o que a evidência da reunião mostra.
 const PERFIL_IDEAL = { segmentos: ['software', 'varejo', 'servicos'], minFuncionarios: 50 };
@@ -35,4 +36,20 @@ function consolidar(chamadas) {
   return { total: resultados.length, status, pareto: Object.entries(motivos).sort((a, b) => b[1] - a[1]), resultados };
 }
 
-module.exports = { auditar, consolidar };
+// Leitura por IA incompleta não vira julgamento: a reunião fica pendente até alguém completar.
+function auditarComIa(chamada, resposta) {
+  const { evidencia, pendencias } = conferir(resposta, chamada.anotacao);
+  if (!evidencia || pendencias.length) return { id: chamada.id, status: 'revisar leitura', achados: pendencias };
+  return auditar({ ...chamada, evidencia: { ...evidencia, link: chamada.link } });
+}
+
+// Quem uma pessoa confere: tudo que divergiu e uma parte do que passou.
+// Olhar só as divergências esconderia o erro mais caro, que é aprovar o que estava errado.
+function amostraParaConferir(resultados, parcela = 0.2) {
+  const obrigatorios = resultados.filter((r) => r.status !== 'conforme');
+  const conformes = resultados.filter((r) => r.status === 'conforme').sort((a, b) => String(a.id).localeCompare(String(b.id)));
+  const passo = Math.max(1, Math.round(1 / parcela));
+  return [...obrigatorios, ...conformes.filter((_, i) => i % passo === 0)].map((r) => r.id);
+}
+
+module.exports = { auditar, consolidar, auditarComIa, amostraParaConferir };
