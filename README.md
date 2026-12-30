@@ -69,6 +69,7 @@ Node.js 20 ou mais novo, sem dependências. A instrução enviada ao modelo est�
 
 ## Limites
 
+- Com 10 ou 30 reuniões, o kappa oscila bastante. Os cortes desta página são ponto de partida e pedem nova medição com mais casos.
 - A chamada ao modelo não está incluída. O repositório traz a instrução, a conferência e a medição.
 - A auditoria vale o que vale a anotação. Reunião sem registro continua sendo "sem evidência".
 - Serve para melhorar processo e treinamento. Não deve virar punição individual, porque as pessoas passariam a escrever para o auditor.
